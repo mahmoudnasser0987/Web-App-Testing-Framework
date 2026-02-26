@@ -1,0 +1,31 @@
+2026-02-25 00:47:02 | INFO     | utils.driver_factory:92 | ChromeDriver found at: C:\Users\m3ncn5\.wdm\drivers\chromedriver\win64\145.0.7632.77\chromedriver-win32\chromedriver.exe
+2026-02-25 00:47:04 | INFO     | utils.driver_factory:159 | Window resized to 390x844 (viewport 980x2121, chrome bars -590x-1277)
+2026-02-25 00:47:04 | INFO     | utils.driver_factory:168 | Chrome mobile driver created with device: iPhone 12 Pro
+2026-02-25 00:47:04 | INFO     | regrssion_suite.conftest:78 | WebDriver session started (device: iPhone 12 Pro)
+2026-02-25 00:47:04 | INFO     | regrssion_suite.conftest:114 | Navigating to https://m.twitch.tv/ and rejecting cookie banner
+2026-02-25 00:47:04 | INFO     | pages.base_page:57 | Navigating to: https://m.twitch.tv/
+2026-02-25 00:47:10 | INFO     | pages.home_page:65 | 'Keep using web' prompt handled
+2026-02-25 00:47:16 | INFO     | pages.home_page:77 | Cookie / Advertising Choices banner rejected
+2026-02-25 00:47:19 | INFO     | regrssion_suite.conftest:118 | Cookie banner handled - home page ready
+2026-02-25 00:47:19 | INFO     | regrssion_suite.test_twitch_search:61 | Step 1: Home page loaded and cookie banner rejected
+2026-02-25 00:47:19 | INFO     | regrssion_suite.test_twitch_search:65 | Step 2: Clicking Browse in bottom navigation
+2026-02-25 00:47:19 | INFO     | pages.base_page:79 | Clicking element: ('css selector', 'body > div:nth-child(1) > div:nth-child(2) > a:nth-child(2) > div:nth-child(1)')
+2026-02-25 00:47:19 | INFO     | regrssion_suite.test_twitch_search:69 | Step 3: Searching for 'StarCraft II'
+2026-02-25 00:47:21 | INFO     | pages.base_page:93 | Typing 'StarCraft II' into: ('css selector', "input[type='search'], input[aria-label*='Search'], input[placeholder*='Search'], input[type='text']")
+2026-02-25 00:47:21 | INFO     | regrssion_suite.test_twitch_search:74 | Step 4: Scrolling down 2 times
+2026-02-25 00:47:21 | INFO     | pages.base_page:136 | Scrolling down 2 times
+2026-02-25 00:47:21 | INFO     | pages.base_page:128 | Scrolling down 600px
+2026-02-25 00:47:22 | INFO     | pages.base_page:139 | Scroll 1/2 completed
+2026-02-25 00:47:22 | INFO     | pages.base_page:128 | Scrolling down 600px
+2026-02-25 00:47:22 | INFO     | pages.base_page:139 | Scroll 2/2 completed
+2026-02-25 00:47:22 | INFO     | regrssion_suite.test_twitch_search:78 | Step 5: Selecting streamer at index 0
+2026-02-25 00:47:22 | INFO     | pages.search_page:129 | Found 1 live results
+2026-02-25 00:47:23 | INFO     | pages.search_page:146 | Clicking streamer at index 0: 'StarCraft II'
+2026-02-25 00:47:23 | INFO     | regrssion_suite.test_twitch_search:82 | Step 6: Waiting for streamer page to fully load
+2026-02-25 00:47:23 | INFO     | pages.streamer_page:111 | Waiting up to 8s for streamer page to fully load
+2026-02-25 00:47:33 | INFO     | pages.streamer_page:124 | <video> element found
+2026-02-25 00:47:33 | INFO     | pages.streamer_page:142 | Video ready (readyState=4)
+2026-02-25 00:47:35 | INFO     | pages.streamer_page:153 | Streamer page fully loaded
+2026-02-25 00:47:35 | INFO     | pages.base_page:228 | Screenshot saved: C:\Users\m3ncn5\OneDrive - Siemens AG\Desktop\twitch-selenium-framework\screenshots\streamer_starcraft_ii_20260225_004735.png
+2026-02-25 00:47:35 | INFO     | regrssion_suite.test_twitch_search:93 | Screenshot saved at: C:\Users\m3ncn5\OneDrive - Siemens AG\Desktop\twitch-selenium-framework\screenshots\streamer_starcraft_ii_20260225_004735.png
+2026-02-25 00:47:39 | INFO     | regrssion_suite.conftest:102 | WebDriver session closed

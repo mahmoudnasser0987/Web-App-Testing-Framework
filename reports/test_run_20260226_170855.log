@@ -1,0 +1,33 @@
+2026-02-26 17:08:55 | INFO     | utils.driver_factory:92 | ChromeDriver found at: C:\Users\m3ncn5\.wdm\drivers\chromedriver\win64\145.0.7632.77\chromedriver-win32\chromedriver.exe
+2026-02-26 17:08:57 | INFO     | utils.driver_factory:156 | Browser cookies, cache and storage cleared via CDP
+2026-02-26 17:08:58 | INFO     | utils.driver_factory:171 | Window resized to 412x915 (viewport 981x2177, chrome bars -569x-1262)
+2026-02-26 17:08:58 | INFO     | utils.driver_factory:180 | Chrome mobile driver created with device: Samsung Galaxy S20 Ultra
+2026-02-26 17:08:58 | INFO     | regression_suite.conftest:78 | WebDriver session started (device: Samsung Galaxy S20 Ultra)
+2026-02-26 17:08:58 | INFO     | regression_suite.conftest:114 | Navigating to https://m.twitch.tv/ and rejecting cookie banner
+2026-02-26 17:08:58 | INFO     | pages.base_page:57 | Navigating to: https://m.twitch.tv/
+2026-02-26 17:09:03 | INFO     | pages.base_page:243 | Modal dismissed successfully
+2026-02-26 17:09:04 | INFO     | pages.home_page:65 | 'Keep using web' prompt handled
+2026-02-26 17:09:10 | INFO     | pages.home_page:77 | Cookie / Advertising Choices banner rejected
+2026-02-26 17:09:13 | INFO     | regression_suite.conftest:118 | Cookie banner handled - home page ready
+2026-02-26 17:09:13 | INFO     | regression_suite.test_twitch_search:61 | Step 1: Home page loaded and cookie banner rejected
+2026-02-26 17:09:13 | INFO     | regression_suite.test_twitch_search:65 | Step 2: Clicking Browse in bottom navigation
+2026-02-26 17:09:13 | INFO     | pages.base_page:79 | Clicking element: ('xpath', "//div[contains(text(),'Browse')]")
+2026-02-26 17:09:13 | INFO     | regression_suite.test_twitch_search:69 | Step 3: Searching for 'StarCraft II'
+2026-02-26 17:09:16 | INFO     | pages.base_page:93 | Typing 'StarCraft II' into: ('css selector', "input[type='search'], input[aria-label*='Search'], input[placeholder*='Search'], input[type='text']")
+2026-02-26 17:09:16 | INFO     | regression_suite.test_twitch_search:74 | Step 4: Scrolling down 2 times
+2026-02-26 17:09:16 | INFO     | pages.base_page:136 | Scrolling down 2 times
+2026-02-26 17:09:16 | INFO     | pages.base_page:128 | Scrolling down 600px
+2026-02-26 17:09:17 | INFO     | pages.base_page:139 | Scroll 1/2 completed
+2026-02-26 17:09:17 | INFO     | pages.base_page:128 | Scrolling down 600px
+2026-02-26 17:09:17 | INFO     | pages.base_page:139 | Scroll 2/2 completed
+2026-02-26 17:09:17 | INFO     | regression_suite.test_twitch_search:78 | Step 5: Selecting streamer at index 0
+2026-02-26 17:09:17 | INFO     | pages.search_page:129 | Found 1 live results
+2026-02-26 17:09:18 | INFO     | pages.search_page:146 | Clicking streamer at index 0: 'StarCraft II'
+2026-02-26 17:09:18 | INFO     | regression_suite.test_twitch_search:82 | Step 6: Waiting for streamer page to fully load
+2026-02-26 17:09:18 | INFO     | pages.streamer_page:111 | Waiting up to 8s for streamer page to fully load
+2026-02-26 17:09:27 | INFO     | pages.streamer_page:124 | <video> element found
+2026-02-26 17:09:27 | INFO     | pages.streamer_page:142 | Video ready (readyState=4)
+2026-02-26 17:09:29 | INFO     | pages.streamer_page:153 | Streamer page fully loaded
+2026-02-26 17:09:30 | INFO     | pages.base_page:228 | Screenshot saved: C:\Users\m3ncn5\OneDrive - Siemens AG\Desktop\twitch-selenium-framework\screenshots\streamer_starcraft_ii_20260226_170929.png
+2026-02-26 17:09:30 | INFO     | regression_suite.test_twitch_search:93 | Screenshot saved at: C:\Users\m3ncn5\OneDrive - Siemens AG\Desktop\twitch-selenium-framework\screenshots\streamer_starcraft_ii_20260226_170929.png
+2026-02-26 17:09:32 | INFO     | regression_suite.conftest:102 | WebDriver session closed
